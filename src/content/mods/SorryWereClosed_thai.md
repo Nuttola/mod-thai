@@ -13,8 +13,8 @@ gallery:
   - '/img/mods/sorry-we-closed-thai/03.webp'
   - '/img/mods/sorry-we-closed-thai/04.webp'
 video: ''
-downloadUrl: ''
-downloadNote: 'https://www.mediafire.com/file/pfewm3z69egrj8d/SWC_ThaiMod_v1.0.0_By_%25E0%25B8%2594%25E0%25B8%25AD%25E0%25B8%2581%25E0%25B8%2595%25E0%25B8%25B5%25E0%25B8%2599%25E0%25B9%2580%25E0%25B8%259B%25E0%25B9%2587%25E0%25B8%2594%25E0%25B8%25AB%25E0%25B8%25AD%25E0%25B8%25A1%25E0%25B9%2581%25E0%25B8%25AE%25E0%25B8%2587.zip/file'
+downloadUrl: 'https://www.mediafire.com/file/pfewm3z69egrj8d/SWC_ThaiMod_v1.0.0_By_%25E0%25B8%2594%25E0%25B8%25AD%25E0%25B8%2581%25E0%25B8%2595%25E0%25B8%25B5%25E0%25B8%2599%25E0%25B9%2580%25E0%25B8%259B%25E0%25B9%2587%25E0%25B8%2594%25E0%25B8%25AB%25E0%25B8%25AD%25E0%25B8%25A1%25E0%25B9%2581%25E0%25B8%25AE%25E0%25B8%2587.zip/file'
+downloadNote: 'ไฟล์ ZIP เวอร์ชัน 1.0.0 จาก MediaFire'
 gameLinks:
   - label: 'Epic Games Store'
     url: 'https://store.epicgames.com/p/sorry-were-closed-724c86'
