@@ -15,7 +15,7 @@ gallery:
   - '/img/mods/tiktok-chat-tts/05.webp'
 video: ''
 downloadUrl: 'https://github.com/Nuttola/TikTok-TTS/releases/download/v1.3.0/TikTokTTS-v1.3.0.zip'
-downloadNote: 'ไฟล์ ZIP เวอร์ชัน 1.3.0 ขนาด 32.7 MB จาก GitHub Releases — ใน ZIP มี 4 ไฟล์ ไม่มี config.json / log.txt / cache / API key'
+downloadNote: 'ไฟล์ ZIP เวอร์ชัน 1.3.0 จาก GitHub Releases'
 gameLinks: []
 install:
   - 'ดาวน์โหลด ZIP แล้วแตกไว้ที่ใดก็ได้ (เช่น D:\TikTokTTS) — ไม่ต้องติดตั้ง และไม่ควรแตกใส่ Program Files'
@@ -84,15 +84,6 @@ v1.2.0 เพิ่มการอ่านแชท **YouTube Live** ในโ�
 - อยากได้ค่าตั้งเดิม (ชื่อผู้ใช้/เสียง/ธีม/YouTube) → คัดลอก `config.json` จากโฟลเดอร์เดิมมาวางข้าง exe v1.3.0 ได้เลย ค่าที่เพิ่มใหม่จะใช้ค่าเริ่มต้นให้เอง (ไม่ต้องคัดลอก `cache` ก็ได้)
 - หลังใช้ v1.3.0 ขึ้นไป ครั้งต่อไปกดปุ่ม **อัปเดตโปรแกรม** ในแอปได้เลย — v1.1.0 และ v1.2.0 ยังไม่มีปุ่มนี้ จึงต้องโหลด v1.3.0 เองหนึ่งครั้งก่อน
 - `config.json` อาจมี YouTube API Key ของคุณอยู่ — อย่าส่งไฟล์นี้ให้คนอื่น
-
-## ดาวน์โหลด
-
-- **ไฟล์โปรแกรม:** [TikTokTTS-v1.3.0.zip](https://github.com/Nuttola/TikTok-TTS/releases/download/v1.3.0/TikTokTTS-v1.3.0.zip) — 32.7 MB
-- **หน้า Release:** [GitHub — Nuttola/TikTok-TTS Releases](https://github.com/Nuttola/TikTok-TTS/releases/latest) (มี `latest.json`, `SHA256.txt`, `CHANGELOG.txt` ให้ตรวจสอบ)
-- **โปรเจกต์บน GitHub:** [github.com/Nuttola/TikTok-TTS](https://github.com/Nuttola/TikTok-TTS)
-- **SHA-256 ของ ZIP:** `5492b5d6b19b25eb44d1f73877743e1640b60882a171d221cf6b6d3d9f0915a3`
-
-ใน ZIP มี 4 ไฟล์: `TikTokTTS.exe`, `README-อ่านก่อน.txt`, `LICENSE-ลิขสิทธิ์.txt`, `CHANGELOG.txt` — ไม่มี `config.json` / `log.txt` / `cache` / API key ใด ๆ (`latest.json` เป็นไฟล์สำหรับตัวอัปเดต อยู่ในหน้า Release เท่านั้น ไม่อยู่ใน ZIP)
 
 ## สนับสนุนผู้พัฒนา
 
